@@ -1,0 +1,7 @@
+*
+!public/.htaccess
+!public/index.php
+!public/favicon.ico
+!public/robots.txt
+!.gitignore
+!vendor/
